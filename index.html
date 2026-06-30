@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Table 29 — Breakfast Guide</title>
+<style>
+:root{--gold:#cBa45c;--gold2:#e7cd8a;--bg:#0d0d0f;--card:#16161a;--line:#2b2b30;--ink:#ece9e2;--mut:#9a978f;}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{background:var(--bg);color:var(--ink);font-family:Georgia,'Times New Roman',serif;line-height:1.6;-webkit-font-smoothing:antialiased;}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px;}
+header{text-align:center;padding:64px 20px 40px;border-bottom:1px solid var(--line);background:radial-gradient(120% 80% at 50% 0,#1b1b20 0,var(--bg) 70%);}
+.kicker{letter-spacing:.42em;text-transform:uppercase;font-size:12px;color:var(--gold);font-family:Helvetica,Arial,sans-serif;}
+h1{font-size:64px;color:var(--gold2);margin:6px 0 4px;font-weight:400;letter-spacing:1px;}
+.sub{color:var(--mut);font-style:italic;font-size:18px;max-width:620px;margin:10px auto 0;}
+.loc{margin-top:18px;font-family:Helvetica,Arial,sans-serif;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--mut);}
+section{padding:54px 0 8px;}
+.sec-head{display:flex;align-items:center;gap:18px;margin-bottom:8px;}
+.sec-head h2{color:var(--gold2);font-size:34px;font-weight:400;white-space:nowrap;}
+.sec-head .rule{height:1px;background:linear-gradient(90deg,var(--gold),transparent);flex:1;}
+.sec-intro{color:var(--mut);font-size:16px;max-width:760px;margin-bottom:28px;}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:22px;}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;transition:transform .18s ease,border-color .18s ease;}
+.card:hover{transform:translateY(-4px);border-color:var(--gold);}
+.ph{position:relative;aspect-ratio:4/3;overflow:hidden;background:#000;}
+.ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s ease;}
+.card:hover .ph img{transform:scale(1.05);}
+.body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1;}
+.body h3{color:var(--gold2);font-size:21px;font-weight:400;}
+.body p{color:var(--ink);font-size:15px;}
+.cap{font-family:Helvetica,Arial,sans-serif;font-size:10.5px;color:#6f6c66;padding:8px 18px 0;border-top:1px solid var(--line);margin-top:auto;}
+footer{margin-top:60px;border-top:1px solid var(--line);padding:34px 20px 60px;text-align:center;color:var(--mut);font-size:13px;}
+footer a{color:var(--gold);}
+.note{background:#15130d;border:1px solid #3a3320;border-radius:10px;padding:14px 18px;color:#cabf9f;font-size:13.5px;max-width:820px;margin:22px auto 0;font-family:Helvetica,Arial,sans-serif;}
+@media(max-width:560px){h1{font-size:44px;}.sec-head h2{font-size:26px;}}
+</style>
+</head>
+<body>
+<header>
+  <div class="kicker">Table 29 &nbsp;&middot;&nbsp; Breakfast</div>
+  <h1>Breakfast, Explained</h1>
+  <p class="sub">A selection of freshly prepared breakfast favourites &mdash; here&rsquo;s what every dish on the card actually is.</p>
+  <div class="loc">Park Hyatt &middot; Banjara Hills &middot; Hyderabad</div>
+  <div class="note">Tip for Hyderabad: the two local specialities to try are <strong>Pesarattu</strong> (the green moong-dal dosa) and <strong>Irani Chai</strong> &mdash; both are regional classics you won&rsquo;t find done as well elsewhere.</div>
+</header>
+<main class="wrap">
+<section>
+<div class="sec-head"><h2>Dosa</h2><div class="rule"></div></div>
+<p class="sec-intro">Naturally vegan and gluten-free, a dosa is a thin crepe made from a fermented batter of rice and split black lentils (urad dal), spread paper-thin and crisped on a hot griddle. Served with coconut chutney and sambar (a tangy lentil-and-vegetable broth).</p>
+<div class="grid">
+  <article class="card">
+    <div class="ph"><img loading="lazy" src="images/ragi-dosa.jpg" alt="Ragi Dosa"></div>
+    <div class="body"><h3>Ragi Dosa</h3><p>Made with ragi (finger millet) blended into the batter, giving an earthy, nutty flavour and a darker colour. Ragi is rich in iron and calcium, so this is the healthiest of the four.</p></div>
+    <div class="cap">Photo: Wikimedia Commons &middot; File: Ragi Dosa Mumbai.jpg</div>
+  </article>
+  <article class="card">
+    <div class="ph"><img loading="lazy" src="images/pesarattu.jpg" alt="Pesarattu"></div>
+    <div class="body"><h3>Pesarattu</h3><p>An Andhra/Telangana local speciality (you're in the right city for it). The batter is whole green gram (green moong dal) instead of rice, so it's green-tinted and high in protein, usually laced with ginger, green chilli and onion. Served with ginger chutney.</p></div>
+    <div class="cap">Photo: Wikimedia Commons &middot; File: Pesarattu.jpg</div>
+  </article>
+  <article class="card">
+    <div class="ph"><img loading="lazy" src="images/masala-dosa.jpg" alt="Masala Dosa"></div>
+    <div class="body"><h3>Masala Dosa</h3><p>The classic. A crisp dosa folded around a filling of spiced mashed potato cooked with onion, turmeric, mustard seeds and curry leaves. The most popular choice.</p></div>
+    <div class="cap">Photo: Wikimedia Commons &middot; File: Masala dosa 01.jpg</div>
+  </article>
+  <article class="card">
+    <div class="ph"><img loading="lazy" src="images/mysore-dosa.jpg" alt="Mysore Masala Dosa"></div>
+    <div class="body"><h3>Mysore Masala Dosa</h3><p>A masala dosa with a spicy red garlic-and-chilli chutney smeared on the inside before the potato is added. Hotter and more pungent than the plain masala dosa; originally from Karnataka.</p></div>
+    <div class="cap">Photo: Wikimedia Commons &middot; File: Mysore masala dosa in Mysuru, July 2013.jpg</div>
+  </article>
+</div>
+</section>
+<section>
+<div class="sec-head"><h2>Uttapam</h2><div class="rule"></div></div>
+<p class="sec-intro">Think of this as a thick, soft savoury pancake made from the same fermented rice-and-lentil batter as dosa, but poured thicker so it stays spongy rather than crisp, with toppings pressed into the surface as it cooks. A bit like an Indian savoury pizza-pancake.</p>
+<div class="grid">
+  <article class="card">
+    <div class="ph"><img loading="lazy" src="images/masala-uttapam.jpg" alt="Masala Uttapam"></div>
+    <div class="body"><h3>Masala Uttapam</h3><p>Topped with a mix of chopped onion, tomato, green chilli and coriander with light spices pressed into the batter.</p></div>
+    <div class="cap">Photo: Wikimedia Commons &middot; File: Uttapam-garnishing.jpg</div>
+  </article>
+  <article class="card">
+    <div class="ph"><img loading="lazy" src="images/onion-uttapam.jpg" alt="Onion Uttapam"></div>
+    <div class="body"><h3>Onion Uttapam</h3><p>Generously topped with chopped onions (and usually a little green chilli and coriander). Sweet-savoury and simple.</p></div>
+    <div class="cap">Photo: Wikimedia Commons &middot; File: Onion "Uttapam".jpg</div>
+  </article>
+  <article class="card">
+    <div class="ph"><img loading="lazy" src="images/podi-uttapam.jpg" alt="Podi Uttapam"></div>
+    <div class="body"><h3>Podi Uttapam</h3><p>Spread with 'podi' — a dry spiced powder of ground lentils, dried chilli and sesame (nicknamed 'gunpowder'), often drizzled with oil or ghee. Spicy and very aromatic.</p></div>
+    <div class="cap">Photo: Wikimedia Commons &middot; File: Podi Uttapam.jpg</div>
+  </article>
+  <article class="card">
+    <div class="ph"><img loading="lazy" src="images/cheese-uttapam.jpg" alt="Cheese Uttapam"></div>
+    <div class="body"><h3>Cheese Uttapam</h3><p>A modern, kid-friendly twist: grated cheese melted into the top of the pancake.</p></div>
+    <div class="cap">Photo: Wikimedia Commons &middot; File: Mixed uthappam at Marksmen, Hazratganj, Lucknow (2025-08-02).jpg</div>
+  </article>
+</div>
+</section>
+<section>
+<div class="sec-head"><h2>Paratha</h2><div class="rule"></div></div>
+<p class="sec-intro">A North-Indian pan-fried flatbread: whole-wheat dough wrapped around a filling, rolled out and cooked on a griddle with ghee or oil until flaky and golden. Hearty and filling — served with yogurt (curd), pickle (achar) and butter.</p>
+<div class="grid">
+  <article class="card">
+    <div class="ph"><img loading="lazy" src="images/aloo-paratha.jpg" alt="Aloo Paratha"></div>
+    <div class="body"><h3>Aloo Paratha</h3><p>Stuffed with spiced mashed potato. The most popular paratha in India.</p></div>
+    <div class="cap">Photo: Wikimedia Commons &middot; File: Aloo paratha served with daal, curd and achar.jpg</div>
+  </article>
+  <article class="card">
+    <div class="ph"><img loading="lazy" src="images/gobi-paratha.jpg" alt="Gobi Paratha"></div>
+    <div class="body"><h3>Gobi Paratha</h3><p>Stuffed with grated, spiced cauliflower ('gobi').</p></div>
+    <div class="cap">Photo: Wikimedia Commons &middot; File: Picture of tasty Gobi paratha.JPG</div>
+  </article>
+  <article class="card">
+    <div class="ph"><img loading="lazy" src="images/pyaaz-paratha.jpg" alt="Pyaaz Paratha"></div>
+    <div class="body"><h3>Pyaaz Paratha</h3><p>'Pyaaz' means onion — stuffed with spiced finely-chopped onions. Sharp and savoury.</p></div>
+    <div class="cap">Photo: Wikimedia Commons &middot; File: Tandoori Aloo Pyaz Parantha.jpg</div>
+  </article>
+  <article class="card">
+    <div class="ph"><img loading="lazy" src="images/paneer-paratha.jpg" alt="Paneer Paratha"></div>
+    <div class="body"><h3>Paneer Paratha</h3><p>Stuffed with crumbled paneer (fresh Indian cottage cheese) and mild spices. Rich and the most protein-heavy of the four.</p></div>
+    <div class="cap">Photo: Wikimedia Commons &middot; File: Awadhi palak paneer paratha dahi.jpg</div>
+  </article>
+</div>
+</section>
+<section>
+<div class="sec-head"><h2>Poori Bhaji</h2><div class="rule"></div></div>
+<p class="sec-intro">'Poori' (puri) are small disks of wheat dough deep-fried until they puff up into golden balloons; 'bhaji' is the spiced potato curry served alongside. An indulgent, much-loved breakfast combo. Here the poori dough comes in three colours.</p>
+<div class="grid">
+  <article class="card">
+    <div class="ph"><img loading="lazy" src="images/palak-poori.jpg" alt="Palak Poori"></div>
+    <div class="body"><h3>Palak Poori</h3><p>Spinach ('palak') kneaded into the dough makes a green, mild, earthy poori. Served with the potato bhaji.</p></div>
+    <div class="cap">Photo: Wikimedia Commons &middot; File: Chola Puri.jpg</div>
+  </article>
+  <article class="card">
+    <div class="ph"><img loading="lazy" src="images/beetroot-poori.jpg" alt="Beetroot Poori"></div>
+    <div class="body"><h3>Beetroot Poori</h3><p>Beetroot blended into the dough gives a striking pink/magenta poori with a faint natural sweetness.</p></div>
+    <div class="cap">Photo: Wikimedia Commons &middot; File: Beet root Paratha Food by Ms Ujwala Kasambe DSCN1264 (3).jpg</div>
+  </article>
+  <article class="card">
+    <div class="ph"><img loading="lazy" src="images/plain-poori.jpg" alt="Plain Poori"></div>
+    <div class="body"><h3>Plain Poori</h3><p>The traditional plain wheat poori, puffed and golden, served with the spiced potato bhaji.</p></div>
+    <div class="cap">Photo: Wikimedia Commons &middot; File: Puri Bhajji in Mumbai Restaurant.JPG</div>
+  </article>
+</div>
+</section>
+<section>
+<div class="sec-head"><h2>Eggs to Order</h2><div class="rule"></div></div>
+<p class="sec-intro">Eggs cooked to your preference. The first two are Western brunch classics; the last is an Indian favourite.</p>
+<div class="grid">
+  <article class="card">
+    <div class="ph"><img loading="lazy" src="images/eggs-benedict.jpg" alt="Eggs Benedict"></div>
+    <div class="body"><h3>Eggs Benedict</h3><p>Poached eggs and ham (or bacon) on a toasted English muffin, blanketed in hollandaise — a warm, buttery sauce of egg yolk, butter and lemon.</p></div>
+    <div class="cap">Photo: Wikimedia Commons &middot; File: Eggs Benedict-01-cropped.jpg</div>
+  </article>
+  <article class="card">
+    <div class="ph"><img loading="lazy" src="images/eggs-florentine.jpg" alt="Eggs Florentine"></div>
+    <div class="body"><h3>Eggs Florentine</h3><p>The vegetarian cousin of Benedict: poached eggs over sautéed spinach (‘Florentine’ always means with spinach) on a muffin, topped with hollandaise.</p></div>
+    <div class="cap">Photo: Wikimedia Commons &middot; File: Eggs Florentine - Ala's Cafe 2024-01-21.jpg</div>
+  </article>
+  <article class="card">
+    <div class="ph"><img loading="lazy" src="images/ham-cheese-omelette.jpg" alt="Ham &amp; Cheese Omelette"></div>
+    <div class="body"><h3>Ham &amp; Cheese Omelette</h3><p>A folded omelette filled with diced ham and melted cheese.</p></div>
+    <div class="cap">Photo: Wikimedia Commons &middot; File: Omelette with Ham and Bacon.jpg</div>
+  </article>
+  <article class="card">
+    <div class="ph"><img loading="lazy" src="images/bread-omelette.jpg" alt="Bread Omelette"></div>
+    <div class="body"><h3>Bread Omelette</h3><p>A popular Indian cafe/street style: a spiced omelette (onion, green chilli, coriander) cooked together with slices of bread folded in — essentially an omelette sandwich.</p></div>
+    <div class="cap">Photo: Wikimedia Commons &middot; File: Bread Omelette 6.jpg</div>
+  </article>
+</div>
+</section>
+<section>
+<div class="sec-head"><h2>Hot Breakfast Entrées</h2><div class="rule"></div></div>
+<p class="sec-intro">Western griddle and skillet items, on the sweeter side.</p>
+<div class="grid">
+  <article class="card">
+    <div class="ph"><img loading="lazy" src="images/pancakes.jpg" alt="Pancakes"></div>
+    <div class="body"><h3>Pancakes</h3><p>Fluffy American-style pancakes, stacked and served with maple syrup and butter.</p></div>
+    <div class="cap">Photo: Wikimedia Commons &middot; File: Bacon &amp; maple pancakes - Trading Post Coffee Roasters 2026-02-24.jpg</div>
+  </article>
+  <article class="card">
+    <div class="ph"><img loading="lazy" src="images/waffles.jpg" alt="Waffles"></div>
+    <div class="body"><h3>Waffles</h3><p>Crisp batter cakes with the signature deep grid pattern (often Belgian-style), served with syrup, fruit or cream.</p></div>
+    <div class="cap">Photo: Wikimedia Commons &middot; File: Belgian waffle shop at Namba station 2024.jpg</div>
+  </article>
+  <article class="card">
+    <div class="ph"><img loading="lazy" src="images/french-toast.jpg" alt="French Toast"></div>
+    <div class="body"><h3>French Toast</h3><p>Bread slices dipped in a sweet egg-and-milk batter and pan-fried until golden ('eggy bread'), served with syrup or a dusting of sugar.</p></div>
+    <div class="cap">Photo: Wikimedia Commons &middot; File: French toast 001.jpg</div>
+  </article>
+</div>
+</section>
+<section>
+<div class="sec-head"><h2>Signature Beverages</h2><div class="rule"></div></div>
+<p class="sec-intro">Two Hyderabad/South-Indian coffee-house classics — both worth trying while you're here.</p>
+<div class="grid">
+  <article class="card">
+    <div class="ph"><img loading="lazy" src="images/irani-chai.jpg" alt="Irani Chai"></div>
+    <div class="body"><h3>Irani Chai</h3><p>A Hyderabad institution. Strong black tea brewed and blended with thickened, reduced milk (khoya), lightly spiced — rich, creamy and gently sweet. Traditionally served in the city's Irani cafes alongside Osmania biscuits. A genuine local must-try.</p></div>
+    <div class="cap">Photo: Wikimedia Commons &middot; File: Irani chai and osmania biscuits.jpg</div>
+  </article>
+  <article class="card">
+    <div class="ph"><img loading="lazy" src="images/filter-coffee.jpg" alt="Filter Coffee"></div>
+    <div class="body"><h3>Filter Coffee</h3><p>South Indian filter coffee: grounds slow-dripped through a metal filter, mixed with hot milk and sugar, then 'pulled' back and forth between a tumbler and a wide 'davara' cup to build a frothy head. Strong and aromatic.</p></div>
+    <div class="cap">Photo: Wikimedia Commons &middot; File: Indian filter coffee in Dabarah.jpg</div>
+  </article>
+</div>
+</section>
+</main>
+<footer>
+  <p>Built as a quick illustrated guide to the Table&nbsp;29 breakfast menu.</p>
+  <p style="margin-top:8px">Dish photographs are representative images sourced from <a href="https://commons.wikimedia.org">Wikimedia Commons</a> under Creative Commons / public-domain licences; each card credits its source file. They illustrate the dish type and may differ from the hotel&rsquo;s exact plating.</p>
+</footer>
+</body>
+</html>
